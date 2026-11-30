@@ -1,19 +1,18 @@
-# PlayPista — Site gamer estático
+# PlayPista — edição AZUL Gamer
 
-Pacote preparado para hospedagem gratuita no **GitHub Pages**.
+Versão visual em azul-petróleo, ciano e azul elétrico.
 
 ## Publicar no GitHub Pages
+1. Envie `index.html`, a pasta `assets/` completa e `.nojekyll` para a raiz do repositório.
+2. Acesse Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+3. Seu endereço ficará semelhante a `https://USUARIO.github.io/REPOSITORIO/`.
 
-1. Entre em [github.com](https://github.com) e crie um repositório, por exemplo, `playpista`.
-2. Abra o repositório e use **Add file → Upload files**.
-3. Envie os arquivos `index.html`, `.nojekyll` e `README.md` **na raiz do repositório**, depois confirme em **Commit changes**. **Não envie o ZIP sem descompactar.**
-4. Em **Settings → Pages**, escolha **Build and deployment → Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)` e clique em **Save**.
-6. Aguarde a publicação. O endereço normalmente será `https://SEU-USUARIO.github.io/playpista/` (substitua seu usuário e repositório).
+## Recursos
+- Mantidos: busca, filtros, favoritos, pontuações locais, minijogos próprios, emulador CHIP-8 e atalhos para jogos de plataformas externas.
+- A arte do carro ocupa área independente no layout vertical e usa `object-fit:contain` nas duas versões, evitando cortes.
+- As artes novas são ilustrativas e não representam capas oficiais dos jogos de outras plataformas.
+- O site roda como projeto estático: não precisa de servidor ou banco de dados.
 
-## Informações importantes
-
-- O projeto é um site estático em HTML/CSS/JavaScript e não precisa de servidor, Node ou banco de dados.
-- Minijogos internos executam diretamente no navegador. Alguns jogos listados são de terceiros e abrem seus serviços em nova aba; podem exigir internet, conta ou assinatura.
-- Favoritos e recordes são salvos **no próprio navegador**, não em um banco online: não sincronizam automaticamente entre dispositivos.
-- Para atualizar o site, substitua `index.html` no repositório e faça um novo commit.
+## Arquivos
+- `index.html`: todo o site e suas lógicas de jogos
+- `assets/`: imagens realistas otimizadas em WebP
